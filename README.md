@@ -49,6 +49,8 @@
 
 [`notebooks/eda.ipynb`](notebooks/eda.ipynb) — анализ 35 612 447 пар за недели 0–24: качество данных, время просмотра, реакции и связи с признаками. Таблицы и графики сохранены в ноутбуке.
 
+[`notebooks/baseline.ipynb`](notebooks/baseline.ipynb) — прогноз времени просмотра с помощью константы, линейной регрессии и Ridge. На неделе 25 модели сравниваются по RMSE и NDCG@10.
+
 ### Окружение
 
 Окружение: Python 3.12 и uv.
@@ -61,14 +63,17 @@ uv sync --locked
 
 ### Подготовка данных
 
-Для просмотра сохранённых результатов исходные данные не нужны. Для повторного выполнения анализа скачайте из [VK-LSVD на Hugging Face](https://huggingface.co/datasets/deepvk/VK-LSVD/tree/main) все 25 файлов `week_00.parquet`–`week_24.parquet` среза `up0.01_ir0.01` и два файла метаданных. Разместите их относительно корня проекта:
+Для просмотра сохранённых результатов исходные данные не нужны. Для повторного выполнения анализа скачайте из [VK-LSVD на Hugging Face](https://huggingface.co/datasets/deepvk/VK-LSVD/tree/main) все 25 файлов `week_00.parquet`–`week_24.parquet` среза `up0.01_ir0.01` и два файла метаданных. Для запуска `baseline.ipynb` дополнительно скачайте `week_25.parquet` из [папки validation того же среза](https://huggingface.co/datasets/deepvk/VK-LSVD/tree/main/subsamples/up0.01_ir0.01/validation). Оба ноутбука читают файлы из каталога проекта.
 
 ```text
 data/raw/
-├── subsamples/up0.01_ir0.01/train/
-│   ├── week_00.parquet
-│   ├── …
-│   └── week_24.parquet
+├── subsamples/up0.01_ir0.01/
+│   ├── train/
+│   │   ├── week_00.parquet
+│   │   ├── …
+│   │   └── week_24.parquet
+│   └── validation/
+│       └── week_25.parquet
 └── metadata/
     ├── users_metadata.parquet
     └── items_metadata.parquet
