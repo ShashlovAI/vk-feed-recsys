@@ -1,0 +1,30 @@
+{
+  "model_version": "ridge-v1",
+  "dataset": "deepvk/VK-LSVD",
+  "subset": "up0.01_ir0.01",
+  "training_weeks": [
+    23,
+    24
+  ],
+  "history_last_week": 24,
+  "features": [
+    "duration",
+    "clip_mean",
+    "author_mean",
+    "viewer_mean",
+    "viewer_duration_deviation"
+  ],
+  "duration_upper_bounds": [
+    15,
+    30,
+    60,
+    90
+  ],
+  "prior": 17.332869010657987,
+  "smoothing": 5,
+  "alpha": 100,
+  "n_items": 169965,
+  "n_users": 100000,
+  "sklearn_version": "1.9.1",
+  "duckdb_version": "2.0.0"
+}

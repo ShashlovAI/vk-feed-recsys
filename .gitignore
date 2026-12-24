@@ -21,3 +21,13 @@ __pycache__/
 .DS_Store
 .vscode/
 .idea/
+
+# секреты и локальные проверки
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.pytest_cache/
+*.sqlite*
+*.duckdb.wal

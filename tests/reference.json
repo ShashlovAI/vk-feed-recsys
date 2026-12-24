@@ -1,0 +1,52 @@
+[
+  {
+    "user_id": 218062,
+    "item_id": 5373676,
+    "duration": 86,
+    "clip_mean": 26.343423842348948,
+    "author_mean": 26.343423842348948,
+    "viewer_mean": 21.504989410212154,
+    "viewer_duration_deviation": 9.262682090668203,
+    "predicted_watch_time": 30.729170552078752
+  },
+  {
+    "user_id": 218062,
+    "item_id": 503158,
+    "duration": 44,
+    "clip_mean": 25.409185512462514,
+    "author_mean": 22.10308734733013,
+    "viewer_mean": 21.504989410212154,
+    "viewer_duration_deviation": 10.418382436536964,
+    "predicted_watch_time": 29.620833911218124
+  },
+  {
+    "user_id": 218062,
+    "item_id": 5117706,
+    "duration": 65,
+    "clip_mean": 17.332869010657987,
+    "author_mean": 25.415974534656673,
+    "viewer_mean": 21.504989410212154,
+    "viewer_duration_deviation": 9.262682090668203,
+    "predicted_watch_time": 26.75042242771102
+  },
+  {
+    "user_id": 16845,
+    "item_id": 1832492,
+    "duration": 14,
+    "clip_mean": 17.332869010657987,
+    "author_mean": 17.332869010657987,
+    "viewer_mean": 15.623650564638917,
+    "viewer_duration_deviation": -9.112468036406971,
+    "predicted_watch_time": 9.59504789395321
+  },
+  {
+    "user_id": 6693557,
+    "item_id": 3736001,
+    "duration": 104,
+    "clip_mean": 27.464292668302033,
+    "author_mean": 24.487032884352818,
+    "viewer_mean": 5.260754040787048,
+    "viewer_duration_deviation": 0.0,
+    "predicted_watch_time": 12.404537638898468
+  }
+]

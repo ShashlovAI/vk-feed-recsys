@@ -3,13 +3,32 @@ name = "vk-feed-recsys"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "alembic>=1.16,<2",
+    "argon2-cffi>=23,<27",
     "duckdb==2.0.0",
+    "fastapi>=0.115,<1",
+    "joblib==1.6.0",
+    "numpy==2.5.4",
+    "pandas==3.1.0",
+    "psycopg[binary]>=3.2,<4",
+    "pydantic>=2.10,<3",
+    "pyjwt>=2.10,<3",
+    "python-multipart>=0.0.20,<1",
+    "scikit-learn==1.9.1",
+    "sqlalchemy>=2.0,<3",
+    "uvicorn>=0.32,<1",
+]
+
+[dependency-groups]
+test = [
+    "httpx2>=2,<3",
+    "pytest>=8,<10",
+]
+dev = [
+    {include-group = "test"},
     "ipykernel==7.4.0",
     "ipython==9.17.1",
     "jupyterlab>=4.6.5",
     "matplotlib==3.11.2",
-    "numpy==2.5.4",
-    "pandas==3.1.0",
-    "scikit-learn==1.9.1",
     "seaborn==0.13.2",
 ]
